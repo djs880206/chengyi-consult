@@ -7,6 +7,9 @@
 <meta name="description" content="成懿制所空間設計 預約諮詢表">
 <meta name="theme-color" content="#F5F0EB">
 <meta property="og:title" content="成懿制所｜預約諮詢表">
+<meta property="og:image" content="https://djs880206.github.io/chengyi-consult/assets/logo.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:description" content="邀請您花一點時間，填寫這份預約問卷，讓我們更靠近您的藍圖、聆聽您的故事。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,10 +46,8 @@
     font-size: 1.55rem; letter-spacing: .06em; line-height: 1.5;
     margin: 0 0 4px; text-align: center;
   }
-  .brand-mark {
-    text-align: center; color: var(--muted); font-size: .8rem;
-    letter-spacing: .35em; margin-bottom: 18px;
-  }
+  .logo { display: block; width: 168px; max-width: 46vw; height: auto; margin: 10px auto 20px; }
+  .logo-sm { display: block; width: 46px; height: 46px; margin: 0 auto 10px; }
   .card {
     background: var(--card); border-radius: var(--radius);
     padding: 26px 22px; margin-bottom: 14px;
@@ -136,8 +137,8 @@
 
   <!-- 開始頁 -->
   <section class="page active" id="page-start">
-    <div class="brand-mark">CHENG YI DESIGN</div>
-    <h1>成懿制所｜預約諮詢表</h1>
+    <img class="logo" src="assets/logo.png" width="720" height="690" alt="成懿制所">
+    <h1>預約諮詢表</h1>
     <div class="divider"></div>
     <div class="card intro">
       <p class="lead">你好，歡迎來到成懿制所空間設計</p>
@@ -152,6 +153,7 @@
 
   <!-- 題目頁 -->
   <section class="page" id="page-form">
+    <img class="logo-sm" src="assets/apple-touch-icon.png" width="180" height="180" alt="">
     <h1>成懿制所｜預約諮詢表</h1>
     <p class="hint" style="text-align:center;margin:6px 0 18px"><span class="req" style="margin:0">*</span> 為必填</p>
     <form id="form" novalidate>
